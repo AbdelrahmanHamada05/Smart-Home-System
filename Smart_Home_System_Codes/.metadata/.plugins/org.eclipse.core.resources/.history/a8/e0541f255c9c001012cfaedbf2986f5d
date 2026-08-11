@@ -1,0 +1,12 @@
+#include "ldr.h"
+
+ADC_ConfigType config = {ADC_256_VREF, F_CPU_128};
+
+uint16 LDR_getLightIntensity(void)
+{
+	ADC_init(config);
+	uint16 LDR_ADCValue = ADC_readChannel(LDR_SENSOR_CHANNEL_ID);
+	/* From (0-1023) */
+	float32 lightIntensity = (((float32)LDR_ADCValue / 1023.0) * LDR_SENSOR_MAX_LIGHT_INTENSITY);
+	return (uint16)(lightIntensity);
+}

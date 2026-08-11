@@ -1,0 +1,22 @@
+/*
+ ======================================================================================
+ Name        : mini_project_3.c
+ Author      : Abdelrahman Hamada
+ Description : Smart Home System
+ Date        : 26/9/2025
+ ======================================================================================
+ */
+#include "adc.h"
+#include "lcd.h"
+
+int main(void)
+{
+	ADC_init();
+	LCD_init();
+    while(1)
+    {
+
+    }
+}
+
+

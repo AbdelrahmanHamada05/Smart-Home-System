@@ -1,0 +1,31 @@
+ /******************************************************************************
+ *
+ * Module: DC Motor
+ *
+ * File Name: dcmotor.h
+ *
+ * Description: header file for the DC Motor driver
+ *
+ * Author: Abdelrahman Hamada
+ *
+ *******************************************************************************/
+#ifndef DCMOTOR_H_
+#define DCMOTOR_H_
+
+#include "std_types.h"
+#include "gpio.h"
+
+#define DCMOTOR_IN1_PIN PIN0_ID
+#define DCMOTOR_IN1_PORT PORTB_ID
+
+#define DCMOTOR_IN2_PIN PIN1_ID
+#define DCMOTOR_IN2_PORT PORTB_ID
+
+typedef enum{
+	STOP, CW, A_CW
+}DcMotor_State;
+
+void DcMotor_Init(void);
+void DcMotor_Rotate(DcMotor_State state, uint8 speed);
+
+#endif /* DCMOTOR_H_ */

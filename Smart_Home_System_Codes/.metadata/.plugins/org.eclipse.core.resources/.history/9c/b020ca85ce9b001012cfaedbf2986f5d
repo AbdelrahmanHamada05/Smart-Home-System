@@ -1,0 +1,16 @@
+/*
+ * pwm.h
+ *
+ *  Created on: Sep 27, 2025
+ *      Author: Hp
+ */
+
+#ifndef PWM_H_
+#define PWM_H_
+
+#include "std_types.h"
+#include "gpio.h"
+#define OC0_PIN PIN3_ID
+#define OC0_PORT PORTB_ID
+
+#endif /* PWM_H_ */

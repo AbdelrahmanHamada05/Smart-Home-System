@@ -1,0 +1,36 @@
+00:33:08 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10426 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+
+00:33:11 Build Finished. 0 errors, 1 warnings. (took 3s.37ms)
+

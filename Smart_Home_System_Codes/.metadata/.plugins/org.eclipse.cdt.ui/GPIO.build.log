@@ -1,0 +1,36 @@
+22:03:03 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7130 bytes (21.8% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+
+22:03:06 Build Finished. 0 errors, 1 warnings. (took 2s.984ms)
+

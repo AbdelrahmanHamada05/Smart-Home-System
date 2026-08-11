@@ -1,0 +1,25 @@
+/*
+ * adc.h
+ *
+ *  Created on: Sep 19, 2025
+ *      Author: Hp
+ */
+
+#ifndef ADC_H_
+#define ADC_H_
+
+#include "std_types.h"
+typedef enum{
+	ADC_VREF, ADC_VCC, ADC_256_VREF = 3
+}ADC_RefType;
+typedef enum{
+	F_CPU_1, F_CPU_2, F_CPU_4, F_CPU_8, F_CPU_16, F_CPU_32, F_CPU_64, F_CPU_128
+}ADC_ClockType;
+typedef struct{
+	ADC_RefType ref;
+}ADC_ConfigType;
+void ADC_init(void);
+
+uint16 ADC_readChannel(uint8 ch_num);
+
+#endif /* ADC_H_ */

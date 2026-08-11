@@ -1,0 +1,25 @@
+/*
+ * led.h
+ *
+ *  Created on: Sep 27, 2025
+ *      Author: Hp
+ */
+
+#ifndef LED_H_
+#define LED_H_
+
+#include "std_types.h"
+#include "gpio.h"
+
+typedef enum {
+    LED_RED = PIN5_ID,
+    LED_GREEN = PIN6_ID,
+    LED_BLUE = PIN7_ID
+}LED_ID;
+
+#define LED_PIN PIN5_ID
+#define LED_PORT PORTB_ID
+
+#define
+
+#endif /* LED_H_ */

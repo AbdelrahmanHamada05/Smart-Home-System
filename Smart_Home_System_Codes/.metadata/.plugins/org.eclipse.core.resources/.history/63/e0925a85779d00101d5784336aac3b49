@@ -1,0 +1,28 @@
+ /******************************************************************************
+ *
+ * Module: LED
+ *
+ * File Name: led.c
+ *
+ * Description: Source file for the LED driver
+ *
+ * Author: Abdelrahman Hamada
+ *
+ *******************************************************************************/
+#include "led.h"
+
+void LED_init(void){
+	GPIO_setupPinDirection(LED_PORT, LED_RED, PIN_OUTPUT);
+	GPIO_setupPinDirection(LED_PORT, LED_GREEN, PIN_OUTPUT);
+	GPIO_setupPinDirection(LED_PORT, LED_BLUE, PIN_OUTPUT);
+
+	GPIO_writePin(LED_PORT, LED_RED, LOGIC_LOW);
+	GPIO_writePin(LED_PORT, LED_GREEN, LOGIC_LOW);
+	GPIO_writePin(LED_PORT, LED_BLUE, LOGIC_LOW);
+}
+void LED_on(LED_ID id){
+	GPIO_writePin(LED_PORT, id, LED_ON);
+}
+void LED_off(LED_ID id){
+	GPIO_writePin(LED_PORT, id, LED_OFF);
+}

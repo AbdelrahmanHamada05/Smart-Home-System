@@ -1,0 +1,2375 @@
+15:17:36 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    5902 bytes (18.0% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:17:39 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    5902 bytes (18.0% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:17:40 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    5902 bytes (18.0% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+18:38:54 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../gpio.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"gpio.d" -MT"gpio.o" -c -o "gpio.o" "../gpio.c"
+Finished building: ../gpio.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    5906 bytes (18.0% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+18:38:58 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    5906 bytes (18.0% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:07:01 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../gpio.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"gpio.d" -MT"gpio.o" -c -o "gpio.o" "../gpio.c"
+Finished building: ../gpio.c
+ 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+Finished building: ../lcd.c
+ 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+In file included from ../main.c:2:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    1780 bytes (5.4% Full)
+(.text + .data + .bootloader)
+
+Data:          0 bytes (0.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:07:06 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    1780 bytes (5.4% Full)
+(.text + .data + .bootloader)
+
+Data:          0 bytes (0.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:28:11 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+../main.c: In function 'main':
+../main.c:6: warning: implicit declaration of function 'LCD_init'
+../main.c:7: warning: implicit declaration of function 'LCD_displayCharacter'
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+./main.o: In function `main':
+../main.c:6: undefined reference to `LCD_init'
+../main.c:7: undefined reference to `LCD_displayCharacter'
+make: *** [GPIO.elf] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+21:28:42 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_init':
+../lcd.c:7: warning: implicit declaration of function 'GPIO_setPinDirection'
+../lcd.c:9: warning: implicit declaration of function 'GPIO_setPortDirection'
+../lcd.c:12: warning: implicit declaration of function 'LCD_sendcommand'
+Finished building: ../lcd.c
+ 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+./lcd.o: In function `LCD_init':
+../lcd.c:7: undefined reference to `GPIO_setPinDirection'
+../lcd.c:8: undefined reference to `GPIO_setPinDirection'
+../lcd.c:9: undefined reference to `GPIO_setPortDirection'
+../lcd.c:12: undefined reference to `LCD_sendcommand'
+../lcd.c:13: undefined reference to `LCD_sendcommand'
+../lcd.c:14: undefined reference to `LCD_sendcommand'
+make: *** [GPIO.elf] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+21:29:06 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_init':
+../lcd.c:36: warning: implicit declaration of function 'GPIO_setPinDirection'
+../lcd.c:38: warning: implicit declaration of function 'GPIO_setPortDirection'
+../lcd.c:41: warning: implicit declaration of function 'LCD_sendcommand'
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+./lcd.o: In function `LCD_sendCommand':
+../lcd.c:8: undefined reference to `GPIO_setPinDirection'
+./lcd.o: In function `LCD_sendCommand':
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:113: undefined reference to `GPIO_setPinDirection'
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:113: undefined reference to `GPIO_setPortDirection'
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:113: undefined reference to `LCD_sendcommand'
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:113: undefined reference to `LCD_sendcommand'
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:113: undefined reference to `LCD_sendcommand'
+make: *** [GPIO.elf] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+21:30:17 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    6962 bytes (21.2% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:30:20 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    6962 bytes (21.2% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:32:21 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    6962 bytes (21.2% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:37:35 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    6968 bytes (21.3% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:49:18 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7034 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:49:22 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7034 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:          8 bytes (0.4% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:49:43 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+../main.c: In function 'main':
+../main.c:7: warning: implicit declaration of function 'LCD_displayString'
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7038 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:49:47 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7038 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:50:14 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+../main.c: In function 'main':
+../main.c:7: warning: pointer targets in passing argument 1 of 'LCD_displayString' differ in signedness
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7038 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:50:18 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7038 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:51:17 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+../main.c: In function 'main':
+../main.c:6: warning: initialization makes integer from pointer without a cast
+../main.c:8: warning: passing argument 1 of 'LCD_displayString' makes pointer from integer without a cast
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7050 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:51:20 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7050 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:52:28 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7054 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:52:32 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7054 bytes (21.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:53:38 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7298 bytes (22.3% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:53:41 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7298 bytes (22.3% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:54:13 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c:48:25: warning: multi-character character constant
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7252 bytes (22.1% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:54:17 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7252 bytes (22.1% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:55:59 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7316 bytes (22.3% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:59:28 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c:45: error: conflicting types for 'LCD_displayString'
+../lcd.h:24: error: previous declaration of 'LCD_displayString' was here
+make: *** [lcd.o] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+21:59:36 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+../main.c: In function 'main':
+../main.c:8: warning: pointer targets in passing argument 1 of 'LCD_displayString' differ in signedness
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7358 bytes (22.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+21:59:41 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7358 bytes (22.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+22:00:43 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+../main.c: In function 'main':
+../main.c:8: warning: pointer targets in passing argument 1 of 'LCD_displayString' differ in signedness
+../main.c:6: warning: unused variable 'x'
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7358 bytes (22.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+22:00:51 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+../main.c: In function 'main':
+../main.c:7: warning: pointer targets in passing argument 1 of 'LCD_displayString' differ in signedness
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7282 bytes (22.2% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+22:01:29 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7358 bytes (22.5% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+22:03:03 **** Incremental Build of configuration Debug for project GPIO ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:4:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../lcd.c
+ 
+Building target: GPIO.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,GPIO.map -mmcu=atmega32 -o "GPIO.elf"  ./gpio.o ./lcd.o ./main.o   
+Finished building target: GPIO.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S GPIO.elf  >"GPIO.lss"
+Finished building: GPIO.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 GPIO.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    7130 bytes (21.8% Full)
+(.text + .data + .bootloader)
+
+Data:         16 bytes (0.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:12:31 **** Build of configuration Debug for project Applics ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building file: ../gpio.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"gpio.d" -MT"gpio.o" -c -o "gpio.o" "../gpio.c"
+Finished building: ../gpio.c
+ 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:13:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_intgerToString':
+../lcd.c:209: warning: implicit declaration of function 'itoa'
+Finished building: ../lcd.c
+ 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./gpio.o ./lcd.o ./main.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10348 bytes (31.6% Full)
+(.text + .data + .bootloader)
+
+Data:         22 bytes (1.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:12:39 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10348 bytes (31.6% Full)
+(.text + .data + .bootloader)
+
+Data:         22 bytes (1.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:13:04 **** Clean-only build of configuration Debug for project Applics ****
+make clean 
+rm -rf  ./adc.o ./gpio.o ./lcd.o ./main.o  sizedummy  Applics.lss  ./adc.d ./gpio.d ./lcd.d ./main.d  Applics.elf
+ 
+17:13:05 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building file: ../gpio.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"gpio.d" -MT"gpio.o" -c -o "gpio.o" "../gpio.c"
+Finished building: ../gpio.c
+ 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:13:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_intgerToString':
+../lcd.c:209: warning: implicit declaration of function 'itoa'
+Finished building: ../lcd.c
+ 
+Building file: ../main.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"main.d" -MT"main.o" -c -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./gpio.o ./lcd.o ./main.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10348 bytes (31.6% Full)
+(.text + .data + .bootloader)
+
+Data:         22 bytes (1.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:13:11 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10348 bytes (31.6% Full)
+(.text + .data + .bootloader)
+
+Data:         22 bytes (1.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:55:47 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./gpio.o ./lcd.o ./main.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10348 bytes (31.6% Full)
+(.text + .data + .bootloader)
+
+Data:         22 bytes (1.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+20:15:11 **** Build of configuration Debug for project Applics ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10348 bytes (31.6% Full)
+(.text + .data + .bootloader)
+
+Data:         22 bytes (1.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+14:56:37 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+../adc.c:6: error: conflicting types for 'ADC_init'
+../adc.h:29: error: previous declaration of 'ADC_init' was here
+make: *** [adc.o] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+14:57:21 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building file: ../buzzer.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"buzzer.d" -MT"buzzer.o" -c -o "buzzer.o" "../buzzer.c"
+Finished building: ../buzzer.c
+ 
+Building file: ../dcmotor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"dcmotor.d" -MT"dcmotor.o" -c -o "dcmotor.o" "../dcmotor.c"
+../dcmotor.c: In function 'DcMotor_Init':
+../dcmotor.c:6: warning: implicit declaration of function 'GPIO_SetupPinDirection'
+Finished building: ../dcmotor.c
+ 
+Building file: ../flame_sensor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"flame_sensor.d" -MT"flame_sensor.o" -c -o "flame_sensor.o" "../flame_sensor.c"
+Finished building: ../flame_sensor.c
+ 
+Building file: ../gpio.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"gpio.d" -MT"gpio.o" -c -o "gpio.o" "../gpio.c"
+Finished building: ../gpio.c
+ 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:13:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_intgerToString':
+../lcd.c:209: warning: implicit declaration of function 'itoa'
+Finished building: ../lcd.c
+ 
+Building file: ../ldr.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"ldr.d" -MT"ldr.o" -c -o "ldr.o" "../ldr.c"
+Finished building: ../ldr.c
+ 
+Building file: ../led.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"led.d" -MT"led.o" -c -o "led.o" "../led.c"
+Finished building: ../led.c
+ 
+Building file: ../lm35_sensor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lm35_sensor.d" -MT"lm35_sensor.o" -c -o "lm35_sensor.o" "../lm35_sensor.c"
+Finished building: ../lm35_sensor.c
+ 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+../mini_project_3.c: In function 'main':
+../mini_project_3.c:16: error: incompatible type for argument 1 of 'ADC_init'
+../mini_project_3.c:39: error: invalid use of void expression
+make: *** [mini_project_3.o] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+14:57:49 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+../mini_project_3.c: In function 'main':
+../mini_project_3.c:39: error: invalid use of void expression
+make: *** [mini_project_3.o] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+15:04:43 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:13:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_intgerToString':
+../lcd.c:209: warning: implicit declaration of function 'itoa'
+Finished building: ../lcd.c
+ 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building file: ../pwm.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"pwm.d" -MT"pwm.o" -c -o "pwm.o" "../pwm.c"
+Finished building: ../pwm.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+./dcmotor.o: In function `DcMotor_Init':
+../dcmotor.c:6: undefined reference to `GPIO_SetupPinDirection'
+../dcmotor.c:7: undefined reference to `GPIO_SetupPinDirection'
+make: *** [Applics.elf] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+15:05:05 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../dcmotor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"dcmotor.d" -MT"dcmotor.o" -c -o "dcmotor.o" "../dcmotor.c"
+Finished building: ../dcmotor.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10116 bytes (30.9% Full)
+(.text + .data + .bootloader)
+
+Data:        340 bytes (16.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:42:03 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10112 bytes (30.9% Full)
+(.text + .data + .bootloader)
+
+Data:        340 bytes (16.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:44:25 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10108 bytes (30.8% Full)
+(.text + .data + .bootloader)
+
+Data:        340 bytes (16.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:48:22 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10112 bytes (30.9% Full)
+(.text + .data + .bootloader)
+
+Data:        340 bytes (16.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:55:41 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10084 bytes (30.8% Full)
+(.text + .data + .bootloader)
+
+Data:        344 bytes (16.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:55:48 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10080 bytes (30.8% Full)
+(.text + .data + .bootloader)
+
+Data:        344 bytes (16.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+15:58:11 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10118 bytes (30.9% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:04:58 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10124 bytes (30.9% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:05:24 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10124 bytes (30.9% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:06:35 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building file: ../ldr.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"ldr.d" -MT"ldr.o" -c -o "ldr.o" "../ldr.c"
+Finished building: ../ldr.c
+ 
+Building file: ../lm35_sensor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lm35_sensor.d" -MT"lm35_sensor.o" -c -o "lm35_sensor.o" "../lm35_sensor.c"
+Finished building: ../lm35_sensor.c
+ 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10144 bytes (31.0% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:12:36 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10150 bytes (31.0% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:13:15 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10156 bytes (31.0% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:15:59 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10156 bytes (31.0% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:17:56 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10156 bytes (31.0% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:18:28 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10152 bytes (31.0% Full)
+(.text + .data + .bootloader)
+
+Data:        348 bytes (17.0% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:34:17 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10420 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        364 bytes (17.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+16:34:25 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10420 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        364 bytes (17.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+12:43:48 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../mini_project_3.c:100: error: expected identifier or '(' before '}' token
+make: *** [mini_project_3.o] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+12:43:59 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10420 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        364 bytes (17.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+12:44:25 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10420 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        364 bytes (17.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+12:45:15 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10434 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        364 bytes (17.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+12:45:26 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10420 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        364 bytes (17.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+12:52:08 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10370 bytes (31.6% Full)
+(.text + .data + .bootloader)
+
+Data:        344 bytes (16.8% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+13:06:07 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10390 bytes (31.7% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+18:56:12 **** Clean-only build of configuration Debug for project Mini_Project_3 ****
+make clean 
+rm -rf  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o  sizedummy  Applics.lss  ./adc.d ./buzzer.d ./dcmotor.d ./flame_sensor.d ./gpio.d ./lcd.d ./ldr.d ./led.d ./lm35_sensor.d ./mini_project_3.d ./pwm.d  Applics.elf
+ 
+18:56:13 **** Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building file: ../buzzer.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"buzzer.d" -MT"buzzer.o" -c -o "buzzer.o" "../buzzer.c"
+Finished building: ../buzzer.c
+ 
+Building file: ../dcmotor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"dcmotor.d" -MT"dcmotor.o" -c -o "dcmotor.o" "../dcmotor.c"
+Finished building: ../dcmotor.c
+ 
+Building file: ../flame_sensor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"flame_sensor.d" -MT"flame_sensor.o" -c -o "flame_sensor.o" "../flame_sensor.c"
+Finished building: ../flame_sensor.c
+ 
+Building file: ../gpio.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"gpio.d" -MT"gpio.o" -c -o "gpio.o" "../gpio.c"
+Finished building: ../gpio.c
+ 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:13:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_intgerToString':
+../lcd.c:209: warning: implicit declaration of function 'itoa'
+Finished building: ../lcd.c
+ 
+Building file: ../ldr.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"ldr.d" -MT"ldr.o" -c -o "ldr.o" "../ldr.c"
+Finished building: ../ldr.c
+ 
+Building file: ../led.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"led.d" -MT"led.o" -c -o "led.o" "../led.c"
+Finished building: ../led.c
+ 
+Building file: ../lm35_sensor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lm35_sensor.d" -MT"lm35_sensor.o" -c -o "lm35_sensor.o" "../lm35_sensor.c"
+Finished building: ../lm35_sensor.c
+ 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building file: ../pwm.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"pwm.d" -MT"pwm.o" -c -o "pwm.o" "../pwm.c"
+Finished building: ../pwm.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10390 bytes (31.7% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+18:56:23 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10390 bytes (31.7% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:14:03 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../adc.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"adc.d" -MT"adc.o" -c -o "adc.o" "../adc.c"
+Finished building: ../adc.c
+ 
+Building file: ../buzzer.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"buzzer.d" -MT"buzzer.o" -c -o "buzzer.o" "../buzzer.c"
+Finished building: ../buzzer.c
+ 
+Building file: ../dcmotor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"dcmotor.d" -MT"dcmotor.o" -c -o "dcmotor.o" "../dcmotor.c"
+Finished building: ../dcmotor.c
+ 
+Building file: ../flame_sensor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"flame_sensor.d" -MT"flame_sensor.o" -c -o "flame_sensor.o" "../flame_sensor.c"
+Finished building: ../flame_sensor.c
+ 
+Building file: ../gpio.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"gpio.d" -MT"gpio.o" -c -o "gpio.o" "../gpio.c"
+Finished building: ../gpio.c
+ 
+Building file: ../lcd.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lcd.d" -MT"lcd.o" -c -o "lcd.o" "../lcd.c"
+In file included from ../lcd.c:13:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../lcd.c: In function 'LCD_intgerToString':
+../lcd.c:209: warning: implicit declaration of function 'itoa'
+Finished building: ../lcd.c
+ 
+Building file: ../ldr.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"ldr.d" -MT"ldr.o" -c -o "ldr.o" "../ldr.c"
+Finished building: ../ldr.c
+ 
+Building file: ../led.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"led.d" -MT"led.o" -c -o "led.o" "../led.c"
+Finished building: ../led.c
+ 
+Building file: ../lm35_sensor.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"lm35_sensor.d" -MT"lm35_sensor.o" -c -o "lm35_sensor.o" "../lm35_sensor.c"
+Finished building: ../lm35_sensor.c
+ 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../mini_project_3.c: In function 'main':
+../mini_project_3.c:59: warning: implicit declaration of function 'sprintf'
+../mini_project_3.c:59: warning: incompatible implicit declaration of built-in function 'sprintf'
+../mini_project_3.c:59: warning: pointer targets in passing argument 1 of 'sprintf' differ in signedness
+../mini_project_3.c:62: warning: pointer targets in passing argument 3 of 'LCD_displayStringRowColumn' differ in signedness
+Finished building: ../mini_project_3.c
+ 
+Building file: ../pwm.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"pwm.d" -MT"pwm.o" -c -o "pwm.o" "../pwm.c"
+Finished building: ../pwm.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   11792 bytes (36.0% Full)
+(.text + .data + .bootloader)
+
+Data:        354 bytes (17.3% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:14:12 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   11792 bytes (36.0% Full)
+(.text + .data + .bootloader)
+
+Data:        354 bytes (17.3% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:19:39 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../mini_project_3.c: In function 'main':
+../mini_project_3.c:60: warning: passing argument 3 of 'LCD_displayStringRowColumn' makes pointer from integer without a cast
+Finished building: ../mini_project_3.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10406 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:19:44 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10406 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:20:57 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+../mini_project_3.c: In function 'main':
+../mini_project_3.c:60: warning: passing argument 1 of 'LCD_displayString' makes pointer from integer without a cast
+Finished building: ../mini_project_3.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10406 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:21:00 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10406 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:23:08 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10406 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:24:07 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10414 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:31:03 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10426 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+00:33:08 **** Incremental Build of configuration Debug for project Mini_Project_3 ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Mini_Project_3.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_3.map -mmcu=atmega32 -o "Mini_Project_3.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Mini_Project_3.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_3.elf  >"Mini_Project_3.lss"
+Finished building: Mini_Project_3.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_3.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10426 bytes (31.8% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 

@@ -1,0 +1,97 @@
+/*
+ ======================================================================================
+ Name        : mini_project_3.c
+ Author      : Abdelrahman Hamada
+ Description : Smart Home System
+ Date        : 26/9/2025
+ ======================================================================================
+ */
+#include "adc.h"
+#include "hal.h"
+
+ADC_ConfigType config = {ADC_256_VREF, F_CPU_128};
+
+int main(void)
+{
+	ADC_init(&config);
+	LCD_init();
+	LED_init();
+	FlameSensor_init();
+	DcMotor_Init();
+	Buzzer_init();
+
+	LCD_displayStringRowColumn(0, 0, "FAN IS OFF");
+	LCD_displayStringRowColumn(1, 0, "Temp=20");
+	LCD_displayStringRowColumn(1, 9, "LDR=100%");
+    while(1)
+    {
+    	while(FlameSensor_getValue() == LOGIC_HIGH)
+    	{
+    		LCD_clearScreen();
+    		LCD_displayStringRowColumn(0, 0, "CRITICAL ALERT!!");
+    		Buzzer_on();
+    	}
+    	Buzzer_off();
+
+        uint8 temp = LM35_getTemperature();
+        uint8 light = LDR_getLightIntensity();
+
+    	LCD_displayStringRowColumn(0, 0, "FAN IS ");
+    	LCD_displayStringRowColumn(1, 0, "Temp=");
+    	LCD_moveCursor(0, 5);
+    	LCD_displayString("  ");
+    	LCD_moveCursor(0, 5);
+    	LCD_intgerToString(temp);
+    	LCD_displayStringRowColumn(1, 8, "LDR=");
+    	LCD_moveCursor(1, 12);
+    	LCD_displayString("   ");
+    	LCD_moveCursor(1, 12);
+    	LCD_intgerToString(light);
+    	LCD_displayStringRowColumn(1, 15, "%");
+
+
+    	if(temp >= 40) {
+			DcMotor_Rotate(CW, 100);
+			LCD_displayStringRowColumn(0, 7, "ON ");
+		}
+		else if(temp >= 35) {
+			DcMotor_Rotate(CW, 75);
+			LCD_displayStringRowColumn(0, 7, "ON ");
+		}
+		else if(temp >= 30) {
+			DcMotor_Rotate(CW, 50);
+			LCD_displayStringRowColumn(0, 7, "ON ");
+		}
+		else if(temp >= 25) {
+			DcMotor_Rotate(CW, 25);
+			LCD_displayStringRowColumn(0, 7, "ON ");
+		}
+		else {
+			DcMotor_Rotate(STOP, 0);
+			LCD_displayStringRowColumn(0, 7, "OFF");
+		}
+    	if(light <= 15) {
+			LED_on(LED_RED);
+			LED_on(LED_GREEN);
+			LED_on(LED_BLUE);
+		}
+		else if(light <= 50) {
+			LED_on(LED_RED);
+			LED_on(LED_GREEN);
+			LED_off(LED_BLUE);
+		}
+		else if(light <= 70) {
+			LED_on(LED_RED);
+			LED_off(LED_GREEN);
+			LED_off(LED_BLUE);
+		}
+		else {
+			LED_off(LED_RED);
+			LED_off(LED_GREEN);
+			LED_off(LED_BLUE);
+		}
+
+    }
+}
+
+

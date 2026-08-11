@@ -1,0 +1,36 @@
+13:06:07 **** Incremental Build of configuration Debug for project Applics ****
+make all 
+Building file: ../mini_project_3.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"mini_project_3.d" -MT"mini_project_3.o" -c -o "mini_project_3.o" "../mini_project_3.c"
+In file included from ../mini_project_3.c:11:
+c:/winavr-20100110/lib/gcc/../../avr/include/util\delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../mini_project_3.c
+ 
+Building target: Applics.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Applics.map -mmcu=atmega32 -o "Applics.elf"  ./adc.o ./buzzer.o ./dcmotor.o ./flame_sensor.o ./gpio.o ./lcd.o ./ldr.o ./led.o ./lm35_sensor.o ./mini_project_3.o ./pwm.o   
+Finished building target: Applics.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Applics.elf  >"Applics.lss"
+Finished building: Applics.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Applics.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:   10390 bytes (31.7% Full)
+(.text + .data + .bootloader)
+
+Data:        350 bytes (17.1% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+
+13:06:11 Build Finished. 0 errors, 1 warnings. (took 3s.811ms)
+

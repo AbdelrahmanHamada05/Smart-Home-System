@@ -1,0 +1,5 @@
+#include "ldr.h"
+uint16 LDR_getLightIntensity(void){
+	ADC_init();
+	ADC_readChannel(LDR_SENSOR_CHANNEL_ID);
+}

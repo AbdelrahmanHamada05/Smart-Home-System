@@ -1,0 +1,19 @@
+/*
+ * hal.h
+ *
+ *  Created on: Sep 28, 2025
+ *      Author: Hp
+ */
+
+#ifndef HAL_H_
+#define HAL_H_
+
+#include "lcd.h"
+#include "led.h"
+#include "buzzer.h"
+#include "flame_sensor.h"
+#include "dcmotor.h"
+#include "lm35_sensor.h"
+#include "ldr.h"
+
+#endif /* HAL_H_ */

@@ -1,0 +1,6 @@
+#include "flame_sensor.h"
+
+void FlameSensor_init(void)
+{
+
+}

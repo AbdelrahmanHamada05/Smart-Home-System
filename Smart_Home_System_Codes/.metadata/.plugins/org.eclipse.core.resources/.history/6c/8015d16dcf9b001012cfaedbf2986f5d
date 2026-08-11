@@ -1,0 +1,20 @@
+/*
+ * ldr.h
+ *
+ *  Created on: Sep 27, 2025
+ *      Author: Hp
+ */
+
+#ifndef LDR_H_
+#define LDR_H_
+
+#include "std_types.h"
+#include "gpio.h"
+
+#define LDR_PIN PIN0_ID
+#define LDR_PORT PORTA_ID
+
+#define LDR_ADC_CHANNEL 0
+uint16 LDR_getLightIntensity(void);
+
+#endif /* LDR_H_ */
