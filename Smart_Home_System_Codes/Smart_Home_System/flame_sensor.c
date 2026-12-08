@@ -1,4 +1,4 @@
- /******************************************************************************
+/******************************************************************************
  *
  * Module: Flame Sensor
  *
@@ -8,19 +8,18 @@
  *
  * Author: Abdelrahman Hamada
  *
- *******************************************************************************/
+ ******************************************************************************/
 #include "flame_sensor.h"
-/* Description:
- * Initializes the flame sensor pin direction
- * */
+
+/*
+ * The sensor's digital output is read by the MCU, so the pin must be an input.
+ */
 void FlameSensor_init(void)
 {
-	GPIO_setupPinDirection(FLAME_SENSOR_PORT, FLAME_SENSOR_PIN, PIN_OUTPUT);
+    GPIO_setupPinDirection(FLAME_SENSOR_PORT, FLAME_SENSOR_PIN, PIN_INPUT);
 }
-/* Description:
- * Reads the value from the flame sensor and returns it
- * */
+
 uint8 FlameSensor_getValue(void)
 {
-	return GPIO_readPin(FLAME_SENSOR_PORT, FLAME_SENSOR_PIN);
+    return GPIO_readPin(FLAME_SENSOR_PORT, FLAME_SENSOR_PIN);
 }
