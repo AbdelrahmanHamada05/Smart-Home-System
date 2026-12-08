@@ -1,17 +1,25 @@
- /******************************************************************************
+/******************************************************************************
  *
  * Module: Common - Platform Types Abstraction
  *
  * File Name: std_types.h
  *
- * Description: types for AVR
+ * Description: Types for AVR
  *
  * Author: Abdelrahman Hamada
  *
- *******************************************************************************/
+ ******************************************************************************/
 
 #ifndef STD_TYPES_H_
 #define STD_TYPES_H_
+
+/*
+ * The AVR project preferences specify an ATmega32 clock of 16 MHz.
+ * The compiler/project setting may override this fallback definition.
+ */
+#ifndef F_CPU
+#define F_CPU 16000000UL
+#endif
 
 /* Boolean Data Type */
 typedef unsigned char boolean;
@@ -34,10 +42,10 @@ typedef signed char           sint8;          /*        -128 .. +127            
 typedef unsigned short        uint16;         /*           0 .. 65535            */
 typedef signed short          sint16;         /*      -32768 .. +32767           */
 typedef unsigned long         uint32;         /*           0 .. 4294967295       */
-typedef signed long           sint32;         /* -2147483648 .. +2147483647      */
-typedef unsigned long long    uint64;         /*       0 .. 18446744073709551615  */
+typedef signed long            sint32;        /* -2147483648 .. +2147483647      */
+typedef unsigned long long    uint64;         /*       0 .. 18446744073709551615 */
 typedef signed long long      sint64;         /* -9223372036854775808 .. 9223372036854775807 */
 typedef float                 float32;
 typedef double                float64;
 
-#endif /* STD_TYPE_H_ */
+#endif /* STD_TYPES_H_ */
