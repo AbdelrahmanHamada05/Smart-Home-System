@@ -8,129 +8,130 @@
  */
 #include "adc.h"
 #include "hal.h"
-#include <util\delay.h>
-
-ADC_ConfigType config = {ADC_256_VREF, F_CPU_128};
+#include <util/delay.h>
 
 int main(void)
 {
-	ADC_init(&config);
-	LCD_init();
-	LED_init();
-	FlameSensor_init();
-	DcMotor_Init();
-	Buzzer_init();
-	/* initialization for the lcd screen display
-	 * */
-	LCD_displayStringRowColumn(0, 0, "FAN IS OFF");
-	LCD_displayStringRowColumn(1, 0, "Temp=20");
-	LCD_displayStringRowColumn(1, 8, "LDR=100%");
-    while(1)
+    ADC_ConfigType adcConfig = {ADC_256_VREF, F_CPU_128};
+    uint8 temp;
+    uint16 light;
+    uint8 flameDetected = 0;
+    uint8 previousFlameDetected = 0;
+
+    ADC_init(&adcConfig);
+    LCD_init();
+    LED_init();
+    FlameSensor_init();
+    DcMotor_Init();
+    Buzzer_init();
+
+    LCD_clearScreen();
+
+    while (1)
     {
+        /*
+         * Keep flame handling non-blocking: the buzzer remains active while
+         * the input is asserted, but the application loop can continue to run.
+         * The normal LCD and actuator updates are held during the alert,
+         * matching the original behavior without a busy-wait lockup.
+         */
+        flameDetected = (FlameSensor_getValue() == LOGIC_HIGH);
 
-    	if(FlameSensor_getValue() == LOGIC_HIGH)
-    	{
-    		LCD_clearScreen();
-    		LCD_displayStringRowColumn(0, 0, "CRITICAL ALERT!!");
-    		Buzzer_on();
-    		/* Looping until the flame sensor reads 0 again
-    		 * */
-    		while(FlameSensor_getValue() == LOGIC_HIGH);
-    	}
-    	else
-    	{
-			Buzzer_off();
-    	}
-    	/* Storing the temperature & light values
-    	 * */
-		uint8 temp = LM35_getTemperature();
-		uint8 light = LDR_getLightIntensity();
-		/* ---------------------------------------------------------------------------- */
+        if (flameDetected)
+        {
+            if (!previousFlameDetected)
+            {
+                LCD_clearScreen();
+                LCD_displayStringRowColumn(0, 0, "CRITICAL ALERT!!");
+            }
 
-		/* --------------------------- LCD Display Updates ---------------------------- */
+            Buzzer_on();
+        }
+        else
+        {
+            Buzzer_off();
 
-		/* Overwriting unused characters after "FAN IS OFF"
-		 * */
-		LCD_displayStringRowColumn(0, 10, "      ");
-		LCD_displayStringRowColumn(0, 0, "FAN IS ");
-		LCD_displayStringRowColumn(1, 0, "Temp=");
+            if (previousFlameDetected)
+            {
+                LCD_clearScreen();
+            }
+        }
 
+        /* Take one sample of each sensor and use it consistently this cycle. */
+        temp = LM35_getTemperature();
+        light = LDR_getLightIntensity();
 
-		if(temp < 100)
-		{
-			LCD_moveCursor(1, 7);
-			LCD_displayCharacter(' ');
-		}
-		else if(temp < 10)
-		{
-			LCD_moveCursor(1, 6);
-			LCD_displayString("  ");
-		}
-		LCD_moveCursor(1, 5);
-		LCD_intgerToString(LM35_getTemperature());
+        if (!flameDetected)
+        {
+            /* ----------------------- LCD Display Updates ----------------------- */
+            LCD_displayStringRowColumn(0, 0, "FAN IS ");
+            LCD_displayStringRowColumn(1, 0, "Temp=");
+            LCD_displayStringRowColumn(1, 5, "   ");
+            LCD_displayStringRowColumn(1, 8, "LDR=");
+            LCD_displayStringRowColumn(1, 12, "   ");
+            LCD_displayStringRowColumn(1, 15, "%");
 
-		LCD_displayStringRowColumn(1, 8, "LDR=");
-		LCD_moveCursor(1, 12);
-		LCD_intgerToString(LDR_getLightIntensity());
-		/* overwrite old digits with spaces
-		 */
-		LCD_displayString("  ");
-		LCD_displayStringRowColumn(1, 15, "%");
+            LCD_moveCursor(1, 5);
+            LCD_intgerToString(temp);
 
-		/* ---------------------------------------------------------------------------- */
+            LCD_moveCursor(1, 12);
+            LCD_intgerToString((int)light);
 
-		/* --------------------- FAN Control Based on Temperature --------------------- */
-		if(temp >= 40) {
-			/*run fan at 100% speed*/
-			DcMotor_Rotate(CW, 100);
-			LCD_displayStringRowColumn(0, 7, "ON ");
-		}
-		else if(temp >= 35) {
-			/*run fan at 75% speed*/
-			DcMotor_Rotate(CW, 75);
-			LCD_displayStringRowColumn(0, 7, "ON ");
-		}
-		else if(temp >= 30) {
-			/*run fan at 50% speed*/
-			DcMotor_Rotate(CW, 50);
-			LCD_displayStringRowColumn(0, 7, "ON ");
-		}
-		else if(temp >= 25) {
-			/*run fan at 25% speed*/
-			DcMotor_Rotate(CW, 25);
-			LCD_displayStringRowColumn(0, 7, "ON ");
-		}
-		else {
-			/*stop fan*/
-			DcMotor_Rotate(STOP, 0);
-			LCD_displayStringRowColumn(0, 7, "OFF");
-		}
-		/* ---------------------------------------------------------------------------- */
+            /* ---------------- FAN Control Based on Temperature ---------------- */
+            if (temp >= 40)
+            {
+                DcMotor_Rotate(CW, 100);
+                LCD_displayStringRowColumn(0, 7, "ON ");
+            }
+            else if (temp >= 35)
+            {
+                DcMotor_Rotate(CW, 75);
+                LCD_displayStringRowColumn(0, 7, "ON ");
+            }
+            else if (temp >= 30)
+            {
+                DcMotor_Rotate(CW, 50);
+                LCD_displayStringRowColumn(0, 7, "ON ");
+            }
+            else if (temp >= 25)
+            {
+                DcMotor_Rotate(CW, 25);
+                LCD_displayStringRowColumn(0, 7, "ON ");
+            }
+            else
+            {
+                DcMotor_Rotate(STOP, 0);
+                LCD_displayStringRowColumn(0, 7, "OFF");
+            }
 
-		/* ---------------- LED Control Based on LDR (Light Intensity) ---------------- */
-		if(light <= 15) {
-			LED_on(LED_RED);
-			LED_on(LED_GREEN);
-			LED_on(LED_BLUE);
-		}
-		else if(light <= 50) {
-			LED_on(LED_RED);
-			LED_on(LED_GREEN);
-			LED_off(LED_BLUE);
-		}
-		else if(light <= 70) {
-			LED_on(LED_RED);
-			LED_off(LED_GREEN);
-			LED_off(LED_BLUE);
-		}
-		else {
-			LED_off(LED_RED);
-			LED_off(LED_GREEN);
-			LED_off(LED_BLUE);
-		}
-		_delay_ms(100);
-	}
+            /* ---------------- LED Control Based on LDR ---------------- */
+            if (light <= 15)
+            {
+                LED_on(LED_RED);
+                LED_on(LED_GREEN);
+                LED_on(LED_BLUE);
+            }
+            else if (light <= 50)
+            {
+                LED_on(LED_RED);
+                LED_on(LED_GREEN);
+                LED_off(LED_BLUE);
+            }
+            else if (light <= 70)
+            {
+                LED_on(LED_RED);
+                LED_off(LED_GREEN);
+                LED_off(LED_BLUE);
+            }
+            else
+            {
+                LED_off(LED_RED);
+                LED_off(LED_GREEN);
+                LED_off(LED_BLUE);
+            }
+        }
+
+        previousFlameDetected = flameDetected;
+        _delay_ms(100);
     }
-
-
-
+}
