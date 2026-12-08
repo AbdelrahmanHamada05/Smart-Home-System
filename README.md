@@ -75,7 +75,7 @@ The firmware is divided into the following source modules in the AVR project:
 
 | Module | Responsibility |
 |---|---|
-| \`main.c\` | Initializes modules and runs the 100 ms application loop |
+| \`main.c\` | Initializes modules and runs the periodic monitoring/control loop |
 | \`adc.c/.h\` | ADC configuration and channel conversion |
 | \`lm35_sensor.c/.h\` | Temperature conversion |
 | \`ldr.c/.h\` | Light-intensity percentage conversion |
